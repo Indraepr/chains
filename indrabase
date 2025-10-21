@@ -1,0 +1,19 @@
+# Chains — Base Template
+
+Repository ini berisi template dasar untuk "chains" (rantai proses/penanganan).  
+File utama:
+- `chains/base_chains.py` — implementasi kelas `BaseChain` sederhana.
+- `README.md` — dokumentasi singkat.
+
+## Tujuan
+Menyediakan struktur awal untuk membuat rangkaian langkah (pipeline) yang dapat di-extend untuk tugas berbeda (mis. pemrosesan teks, alur kerja otomatis, integrasi API).
+
+## Contoh singkat
+Lihat `chains/base_chains.py` untuk contoh cara menambahkan langkah dan menjalankan chain.
+
+## Cara pakai
+1. Clone repo atau edit langsung di GitHub.
+2. Jalankan (jika punya Python) `python -m pip install -r requirements.txt` (jika ada dependensi).
+3. Contoh:
+```bash
+python -c "from chains.base_chains import BaseChain; c=BaseChain(); c.add_step(lambda x:x+' world'); print(c.run('hello'))"
